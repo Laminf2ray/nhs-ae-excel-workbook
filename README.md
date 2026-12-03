@@ -46,5 +46,5 @@ Data downloaded 30 Nov 2026. Several months had been revised by NHS England (fil
 - SPC limits are indicative: 12 points, against the 15–20+ preferred in Making Data Count. The March spike also widens the limits.
 
 ## REFRESH
-Add new monthly files to the source folder, then **Data → Refresh All**. Keep the workbook outside the source folder.
+Add new monthly files to the source folder, then **Data → Refresh All**. Keep the workbook outside the source folder. 
 
